@@ -8,7 +8,7 @@
 ### Embedding Expressions in JSX
 * You can put any valid JavaScript expression inside the curly braces in JSX. For example, 2 + 2, user.firstName, or formatName(user) are all valid JavaScript expressions.
 * In the example below, we embed the result of calling a JavaScript function, formatName(user), into an <h1> element.
-
+`
 function formatName(user) {
   return user.firstName + ' ' + user.lastName;
 }
@@ -27,7 +27,7 @@ const element = (
 ReactDOM.render(
   element,
   document.getElementById('root')
-);
+);`
 
 ### Specifying Attributes with JSX
 * You may use quotes to specify string literals as attributes:
