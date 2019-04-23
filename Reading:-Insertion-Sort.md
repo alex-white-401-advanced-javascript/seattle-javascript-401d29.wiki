@@ -1,10 +1,10 @@
 # Insertion Sort
-* Insertion sort is one of the three common “simple sorts”. The following are generally referred to as simple sorts:
+* Insertion sort is one of the three common `simple sorts`. The following are referred to as simple sorts:
 1. Bubble Sort
 2. Selection Sort
 3. Insertion Sort
-* Insertion is what we call “stable”. A stable sort means that it will keep the original relative order of the input set.
-* A stable sort guarantees that the relative ordering for equivalent values be maintained, while an unstable sort makes no such promises.
+* Insertion is what we call a `stable sort`. A stable sort means that it will keep the original order of the input set.
+* It guarantees that the ordering for equivalent values is maintained.
 *  Both bubble and insertion sort are stable, while selection sort is not.
 * Insertion sort is really only beneficial on small lists. The threshold for this is approximately 50 items.
 
